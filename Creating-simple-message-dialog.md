@@ -1,5 +1,3 @@
-# Creating simple message dialog
-
 In this example we are goin to make simple message dialog.
 
 ## Creating new dialog
